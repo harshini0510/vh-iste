@@ -17,6 +17,17 @@ body {
   align-items: center;
   padding: 20px 80px;
   background-color: #cbd5e1;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+body {
+  padding-top: 80px; /* adjust if navbar height is different */
+}
+html {
+  scroll-behavior: smooth;
 }
 
 .logo-text {
